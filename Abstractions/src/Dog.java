@@ -1,11 +1,11 @@
 public class Dog extends Animal {
     private String breed;
-    private String sex;
+    private String Sex;
 
-    public Dog(String name, int age, String breed, String type, String sex) {
+    public Dog(String name, int age, String breed, String type, String Sex) {
         super(name, age,type);
         this.breed = breed;
-        this.sex = sex;
+        this.Sex = Sex;
     }
 
     @Override
