@@ -1,9 +1,9 @@
 public class Bird extends Animal {
-    private boolean CanFly;
+    private boolean canFly;
 
     public Bird(String name, int age, boolean canFly, String type) {
         super(name, age, type);
-        this.CanFly = canFly;
+        this.canFly = canFly;
     }
 
     @Override
@@ -12,7 +12,7 @@ public class Bird extends Animal {
     }
 
     public void fly() {
-        if (CanFly) {
+        if (canFly) {
             System.out.println(name + " is flying high!");
         } else {
             System.out.println(name + " cannot fly");
