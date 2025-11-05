@@ -1,9 +1,11 @@
 public class Cat extends Animal {
     private String color;
+    private int heigh;
 
-    public Cat(String name, int age, String color) {
+    public Cat(String name, int age, String color, int heigh) {
         super(name, age, color);
         this.color = color;
+        this.heigh = heigh;
     }
 
     @Override
